@@ -1,17 +1,17 @@
-week,channel,reach,impressions,engagement_rate,clicks,website_visits,add_to_cart,purchases,spend_inr
-Week 1,Instagram,180000,420000,6.1,12600,8900,620,155,3000
-Week 2,Instagram,260000,610000,6.5,18300,13200,980,245,3000
-Week 3,Instagram,340000,790000,7.0,26500,19200,1450,360,3000
-Week 4,Instagram,420000,980000,7.4,34200,24600,1900,470,3000
-Week 1,Google Ads,0,120000,4.0,4200,4200,300,75,1500
-Week 2,Google Ads,0,160000,4.2,5900,5900,440,110,1500
-Week 3,Google Ads,0,190000,4.4,7600,7600,570,145,1500
-Week 4,Google Ads,0,210000,4.6,8900,8900,670,168,1500
-Week 1,YouTube Shorts,90000,210000,5.2,1800,1200,70,18,750
-Week 2,YouTube Shorts,130000,300000,5.5,2600,1800,110,28,750
-Week 3,YouTube Shorts,170000,390000,5.8,3400,2400,150,38,750
-Week 4,YouTube Shorts,210000,470000,6.0,4200,2900,180,45,750
-Week 1,LinkedIn,25000,60000,3.2,420,300,20,5,500
-Week 2,LinkedIn,32000,75000,3.4,540,380,25,6,500
-Week 3,LinkedIn,40000,90000,3.6,650,450,30,8,500
-Week 4,LinkedIn,48000,105000,3.8,760,520,35,9,500
+week,channel,impressions,clicks,engagement_rate,website_visits,conversions,spend_inr
+Week 1,Instagram,5200,220,4.1,190,10,1800
+Week 1,Facebook,3100,115,3.2,95,5,1100
+Week 1,Google Ads,2800,150,4.8,150,9,1400
+Week 1,LinkedIn,600,18,2.1,15,1,250
+Week 2,Instagram,6100,270,4.3,230,12,1800
+Week 2,Facebook,3600,140,3.4,115,6,1100
+Week 2,Google Ads,3200,175,5.0,175,11,1400
+Week 2,LinkedIn,700,22,2.3,18,1,250
+Week 3,Instagram,6800,310,4.6,265,15,1800
+Week 3,Facebook,3900,155,3.6,128,7,1100
+Week 3,Google Ads,3500,195,5.2,195,13,1400
+Week 3,LinkedIn,800,26,2.5,22,1,250
+Week 4,Instagram,7400,350,4.8,300,18,900
+Week 4,Facebook,4400,180,3.8,145,8,450
+Week 4,Google Ads,3900,230,5.5,230,17,0
+Week 4,LinkedIn,900,30,2.7,25,2,0
