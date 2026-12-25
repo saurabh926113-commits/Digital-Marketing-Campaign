@@ -1,11 +1,11 @@
-# LinkedIn Brand Story — LOOPLOOM
+# LinkedIn Brand Story — EcoSip
 
-Fashion can move forward without leaving every old garment behind.
+Small everyday choices can shape better habits.
 
-LOOPLOOM is a fictional circular-fashion concept built around pre-loved discovery, upcycled design and creator-led storytelling. Our **#WearItAgain** campaign explores how digital marketing can make reuse feel relevant, expressive and accessible to young consumers.
+EcoSip is a fictional reusable-drinkware brand created for an academic digital marketing project. Our **Refill Your Day** campaign positions a reusable bottle as a convenient everyday companion for students and young professionals.
 
-The idea combines short-form video, search advertising and community participation to turn a consumer trend into a clear brand story.
+Through Instagram storytelling, Facebook reach campaigns, Google Search ads and LinkedIn brand communication, the campaign connects product utility with a simple sustainability message.
 
-**Wear. Repeat. Reduce.**
+**Sip Smart. Live Green.**
 
-#DigitalMarketing #CircularFashion #BrandStrategy #LOOPLOOM
+#DigitalMarketing #EcoSip #BrandStrategy #SustainableChoices
