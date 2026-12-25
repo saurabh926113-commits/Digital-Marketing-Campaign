@@ -1,105 +1,118 @@
-# EcoSip — Digital Marketing Campaign
+# LOOPLOOM — Digital Marketing Campaign
 
-**Tagline:** Drink Smart. Live Green.  
+**Tagline:** Wear. Repeat. Reduce.  
 **Project:** Adobe Digital Marketing Skill Development Training  
-**Brand type:** Hypothetical Indian reusable-bottle brand  
-**Campaign duration:** 30 days | **Market:** India
+**Brand:** Hypothetical circular-fashion label for Gen Z  
+**Campaign duration:** 30 days | **Market:** Urban India
 
-> **Academic simulation:** EcoSip is fictional. All campaign figures are illustrative planning data, not results from live advertising accounts.
+> **Academic simulation:** LOOPLOOM is a fictional concept created for this project. All campaign metrics and outcomes are illustrative planning data, not live advertising results.
 
 ## Dashboard preview
 
-![EcoSip campaign dashboard](assets/ecosip_dashboard.svg)
+![LOOPLOOM Digital Campaign Command Center](assets/looploom_dashboard.svg)
 
 ## 1. Brand concept
-EcoSip sells stylish reusable stainless-steel water bottles for students and young professionals. The value proposition is convenient everyday hydration with a reusable alternative to single-use bottles.
+LOOPLOOM is a Gen Z-focused circular-fashion label that turns pre-loved clothing and textile offcuts into limited-edition, upcycled streetwear. Customers can discover curated second-hand pieces, reworked denim and small-batch drops at accessible prices.
 
-## 2. Objectives
-- Build awareness among urban and semi-urban consumers aged 18–30.
-- Drive qualified visits to a product landing page.
-- Generate enquiries and simulated purchases.
-- Compare channel and creative performance.
+**Trend insight:** Resale, thrift culture, creator-led discovery and more conscious fashion choices are strong themes in youth-oriented digital culture. LOOPLOOM turns these themes into a simple promise: look original, give clothes another life.
 
-## 3. Target audience
+## 2. Campaign idea
+**#WearItAgain — Circular Fashion. A Greener Tomorrow.**
+
+The campaign invites young consumers to style pre-loved fashion in their own way, share outfit transformations and discover limited upcycled drops.
+
+## 3. Objectives
+- Build awareness among style-conscious consumers aged 18–28.
+- Drive qualified visits to the LOOPLOOM collection page.
+- Encourage product views, add-to-carts and purchases.
+- Build community participation through creator styling and the #WearItAgain challenge.
+
+## 4. Target audience
 | Segment | Profile | Motivation |
 |---|---|---|
-| College students | 18–24, campus/hostel | Affordable, stylish, portable |
-| Young professionals | 22–30, office/commute | Durable, convenient |
-| Sustainability-minded buyers | 18–30 | Reusable everyday products |
+| Campus trendsetters | 18–24, students in urban India | Unique style, affordability, social discovery |
+| Young professionals | 22–28, early-career consumers | Personal style, value, convenience |
+| Conscious fashion explorers | 18–28, interested in reuse | Reduce waste, discover one-of-a-kind pieces |
 
-## 4. Positioning
-**Campaign idea:** Refill Your Day.  
-Position EcoSip as the everyday reusable bottle for a modern, on-the-go generation.
+## 5. Positioning
+**Positioning statement:** For style-conscious young Indians who want individuality without always buying new, LOOPLOOM offers curated pre-loved and upcycled streetwear that makes circular fashion feel fresh, expressive and accessible.
 
-Message pillars: convenience, personal style and reuse.
+**Brand personality:** Bold, youthful, creative, inclusive and purpose-led.
 
-## 5. Channel strategy
-| Platform | Role | Format | CTA |
+## 6. Channel strategy
+| Platform | Role | Content / format | CTA |
 |---|---|---|---|
-| Instagram | Awareness/engagement | Reels, Stories, carousel | Shop Now |
-| Facebook | Reach/retargeting | Feed ads, short video | Learn More |
-| Google Ads | Capture search intent | Search ads | Explore EcoSip |
-| LinkedIn | Professional storytelling | Sponsored post | Visit Website |
+| Instagram | Awareness and community | Reels, Stories, outfit transitions, creator thrift flips | Explore the Drop |
+| Google Ads | Capture active intent | Search ads for thrift, pre-loved and upcycled fashion | Shop LOOPLOOM |
+| YouTube Shorts | Discovery | 15–30 second styling transformations | Watch the Flip |
+| LinkedIn | Brand credibility | Founder-style post on circular fashion and responsible marketing | Discover the Brand |
 
 ### Sample Google Search ad
-**Headlines:** Meet Your Everyday Bottle · Choose Reusable. Choose EcoSip · Find Your Favourite Colour  
-**Description:** Make hydration part of your daily routine with a reusable EcoSip bottle. Explore the collection.
+**Headlines:** Pre-Loved. Re-Styled. LOOPLOOM. · Discover Upcycled Streetwear · Make Every Outfit Count  
+**Description:** Find one-of-a-kind pre-loved looks and reworked denim. Refresh your style with LOOPLOOM. Explore the latest drop.
 
 ### Sample Instagram caption
-“Your day goes everywhere. Your bottle should too. 💧 Meet EcoSip — made for classes, commutes and everything in between. Refill your day. Choose reusable. #EcoSip #RefillYourDay #ReusableLiving”
+“Same clothes? New story. ♻️ Give your style a fresh twist with pre-loved finds and reworked pieces from LOOPLOOM. Show us your thrift flip with **#WearItAgain**. Wear. Repeat. Reduce. #CircularFashion #ThriftStyle #UpcycledFashion”
 
-## 6. Illustrative budget
+### Sample LinkedIn post
+“Fashion can move forward without leaving every old garment behind. LOOPLOOM is a fictional circular-fashion concept built around pre-loved discovery, upcycled design and creator-led storytelling. Our #WearItAgain campaign shows how digital marketing can make reuse feel relevant, expressive and accessible to young consumers.”
+
+## 7. Illustrative budget
 | Channel | Allocation | Budget |
 |---|---:|---:|
-| Instagram | 42% | ₹6,300 |
-| Facebook | 25% | ₹3,750 |
-| Google Ads | 28% | ₹4,200 |
-| LinkedIn | 5% | ₹750 |
-| **Total** | **100%** | **₹15,000** |
+| Instagram | 45% | ₹9,000 |
+| Google Ads | 30% | ₹6,000 |
+| YouTube Shorts | 15% | ₹3,000 |
+| LinkedIn | 10% | ₹2,000 |
+| **Total** | **100%** | **₹20,000** |
 
-## 7. Funnel and optimisation
-1. Awareness: Reels and short videos.
-2. Consideration: carousel posts explaining product benefits.
-3. Intent: search ads for reusable-bottle keywords.
-4. Conversion: landing page with a clear purchase/enquiry CTA.
-5. Retention: follow-up content and review requests.
+## 8. Funnel and optimisation
+1. **Awareness:** creator reels, outfit transitions and short-form video.
+2. **Engagement:** #WearItAgain challenge, polls and styling carousels.
+3. **Consideration:** product stories, fabric/rework details and collection pages.
+4. **Conversion:** search ads, clear product pages and simple checkout.
+5. **Retention:** customer styling reposts, drop alerts and post-purchase review prompts.
 
-Test creative hooks, monitor CTR/CPC/conversion rate, reallocate budget based on results, and use consent-aware retargeting.
+Test hooks and creatives weekly. Compare CTR, CPC, add-to-cart rate and cost per purchase. Shift budget toward channels that generate qualified actions, not just views. Use consent-aware measurement and retargeting.
 
-## 8. Dashboard KPIs (simulated)
-| KPI | Illustrative value |
+## 9. Dashboard KPIs — illustrative only
+| KPI | Example value |
 |---|---:|
-| Impressions | 43,280 |
-| Clicks | 1,906 |
-| CTR | 4.40% |
-| Spend | ₹15,000 |
-| Conversions | 96 |
-| Revenue assumption | ₹76,800 |
-| Average CPC | ₹7.87 |
-| CPA | ₹156.25 |
-| ROAS | 5.12x |
+| Reach | 1.2M |
+| Impressions | 2.8M |
+| Engagement rate | 6.8% |
+| Click-through rate | 3.4% |
+| Website visits | 42.6K |
+| Add-to-carts | 3.1K |
 
-Formulas: CTR = clicks ÷ impressions × 100; CPC = spend ÷ clicks; CPA = spend ÷ conversions; ROAS = revenue ÷ ad spend. Revenue assumes an illustrative average order value of ₹800.
+The dashboard graphic is a visual mock-up. These values are fictional examples created to demonstrate how campaign performance could be reported; they are not measured results.
 
-## 9. Repository structure
+## 10. Measurement definitions
+- **Reach:** estimated unique accounts exposed to campaign content.
+- **Impressions:** total times campaign content was displayed.
+- **Engagement rate:** engagements divided by the chosen reach or impression basis.
+- **CTR:** clicks ÷ impressions × 100.
+- **Add-to-cart rate:** add-to-carts ÷ website visits × 100.
+
+## 11. Repository structure
 ```text
 Digital-Marketing-Campaign/
 ├── README.md
 ├── campaign/campaign_strategy.md
 ├── creatives/
-│   ├── instagram_caption.md
 │   ├── google_search_ad.md
+│   ├── instagram_caption.md
 │   └── linkedin_post.md
 ├── data/campaign_metrics.csv
 ├── dashboard/dashboard.py
-└── assets/ecosip_dashboard.svg
+└── assets/looploom_dashboard.svg
 ```
 
-## 10. Learning outcomes
-- Applying STP and positioning to a hypothetical product.
-- Selecting digital channels for campaign objectives.
-- Writing platform-specific ad copy.
-- Planning budget, funnel and measurement.
-- Understanding CTR, CPC, CPA and ROAS.
+## 12. Learning outcomes
+- Applying segmentation, targeting and positioning to a hypothetical brand.
+- Translating a consumer trend into a digital campaign concept.
+- Selecting platforms according to campaign objectives.
+- Creating platform-specific advertising copy.
+- Planning budget, funnel stages and measurable KPIs.
 
-**Disclaimer:** This is an academic demonstration. EcoSip is not a real company; no ads were purchased and no actual customer or platform data was collected.
+**Disclaimer:** LOOPLOOM is a fictional academic brand. No live ads were purchased, no actual customer data was collected, and all dashboard figures are illustrative.
