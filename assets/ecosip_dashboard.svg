@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#f4f7f4"/>
+<text x="45" y="65" font-family="Arial" font-size="34" font-weight="bold" fill="#173c2b">ECOSIP | DIGITAL CAMPAIGN DASHBOARD</text>
+<text x="45" y="100" font-family="Arial" font-size="18" fill="#63756a">30-day simulated campaign performance • India • Sample planning data</text>
+<text x="170" y="175" font-family="Arial" font-size="19" fill="#607267" font-weight="bold">IMPRESSIONS</text><text x="170" y="225" font-family="Arial" font-size="44" fill="#173c2b" font-weight="bold">43,280</text><text x="530" y="175" font-family="Arial" font-size="19" fill="#607267" font-weight="bold">CLICKS</text><text x="530" y="225" font-family="Arial" font-size="44" fill="#173c2b" font-weight="bold">1,906</text><text x="890" y="175" font-family="Arial" font-size="19" fill="#607267" font-weight="bold">CTR</text><text x="890" y="225" font-family="Arial" font-size="44" fill="#173c2b" font-weight="bold">4.40%</text><text x="1250" y="175" font-family="Arial" font-size="19" fill="#607267" font-weight="bold">CONVERSIONS</text><text x="1250" y="225" font-family="Arial" font-size="44" fill="#173c2b" font-weight="bold">96</text>
+<rect x="120" y="285" width="970" height="360" fill="white"/>
+<text x="125" y="270" font-family="Arial" font-size="24" fill="#173c2b" font-weight="bold">Daily reach and traffic trend</text>
+<line x1="140" y1="610" x2="1060" y2="610" stroke="#dce5dd"/><text x="95" y="616" font-family="Arial" font-size="14" fill="#444">0</text><line x1="140" y1="540" x2="1060" y2="540" stroke="#dce5dd"/><text x="95" y="546" font-family="Arial" font-size="14" fill="#444">500</text><line x1="140" y1="470" x2="1060" y2="470" stroke="#dce5dd"/><text x="95" y="476" font-family="Arial" font-size="14" fill="#444">1000</text><line x1="140" y1="400" x2="1060" y2="400" stroke="#dce5dd"/><text x="95" y="406" font-family="Arial" font-size="14" fill="#444">1500</text><line x1="140" y1="330" x2="1060" y2="330" stroke="#dce5dd"/><text x="95" y="336" font-family="Arial" font-size="14" fill="#444">2000</text>
+<polyline fill="none" stroke="#287db1" stroke-width="5" points="140,555 205,540 270,528 335,500 400,475 465,485 530,450 595,430 660,405 725,390 790,360 855,375 920,335 985,310 1050,295"/>
+<polyline fill="none" stroke="#f28c28" stroke-width="5" points="140,610 205,600 270,590 335,580 400,565 465,560 530,545 595,535 660,520 725,515 790,500 855,505 920,485 985,475 1050,460"/>
+<text x="145" y="680" font-family="Arial" font-size="16" fill="#444">Campaign day 1 → 30</text>
+<text x="1180" y="270" font-family="Arial" font-size="24" fill="#173c2b" font-weight="bold">Budget allocation</text>
+<circle cx="1370" cy="470" r="130" fill="#287db1"/><path d="M1370 470 L1370 340 A130 130 0 0 1 1492 515 Z" fill="#f28c28"/><path d="M1370 470 L1492 515 A130 130 0 0 1 1340 596 Z" fill="#2ca02c"/><path d="M1370 470 L1340 596 A130 130 0 0 1 1370 340 Z" fill="#d62728"/>
+<text x="1350" y="460" font-family="Arial" font-size="22" fill="white">42%</text><text x="1200" y="630" font-family="Arial" font-size="18" fill="#173c2b">Instagram 42% • Facebook 25%</text><text x="1200" y="660" font-family="Arial" font-size="18" fill="#173c2b">Google Ads 28% • LinkedIn 5%</text>
+<text x="125" y="750" font-family="Arial" font-size="24" font-weight="bold" fill="#173c2b">Efficiency snapshot</text>
+<text x="125" y="800" font-family="Arial" font-size="21" fill="#173c2b">Spend ₹15,000   |   Revenue ₹76,800   |   CPC ₹7.87   |   CPA ₹156.25   |   ROAS 5.12x</text>
+<text x="1180" y="750" font-family="Arial" font-size="24" font-weight="bold" fill="#173c2b">Campaign insights</text>
+<text x="1180" y="790" font-family="Arial" font-size="17" fill="#33483a">Instagram drives discovery.</text><text x="1180" y="820" font-family="Arial" font-size="17" fill="#33483a">Google Ads captures search intent.</text>
+</svg>
