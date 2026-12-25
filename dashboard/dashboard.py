@@ -1,28 +1,55 @@
-import pandas as pd
-import matplotlib.pyplot as plt
+"""LOOPLOOM campaign dashboard — illustrative academic simulation.
+
+Run with: streamlit run dashboard/dashboard.py
+Install: pip install streamlit pandas plotly
+"""
 from pathlib import Path
+import pandas as pd
+import plotly.express as px
+import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
-df = pd.read_csv(ROOT / "data" / "campaign_metrics.csv")
-spend = df["spend_inr"].sum()
-clicks = df["clicks"].sum()
-impressions = df["impressions"].sum()
-conversions = df["conversions"].sum()
-revenue = df["revenue_inr"].sum()
+DATA = ROOT / "data" / "campaign_metrics.csv"
 
-print(f"Impressions: {impressions:,}")
-print(f"Clicks: {clicks:,}")
-print(f"CTR: {clicks / impressions * 100:.2f}%")
-print(f"CPC: ₹{spend / clicks:.2f}")
-print(f"CPA: ₹{spend / conversions:.2f}")
-print(f"ROAS: {revenue / spend:.2f}x")
+st.set_page_config(page_title="LOOPLOOM Campaign Dashboard", page_icon="♻️", layout="wide")
+st.title("♻️ LOOPLOOM | Digital Campaign Command Center")
+st.caption("Wear. Repeat. Reduce.  •  #WearItAgain  •  30-day academic campaign simulation")
+st.warning("Illustrative planning data only — not live advertising or customer results.")
 
-fig, ax = plt.subplots(figsize=(10, 5))
-ax.plot(df["day"], df["impressions"], label="Impressions")
-ax.set_title("EcoSip — Daily Campaign Impressions (Simulated)")
-ax.set_xlabel("Campaign day")
-ax.set_ylabel("Impressions")
-ax.grid(alpha=0.25)
-ax.legend()
-fig.tight_layout()
-fig.savefig(ROOT / "assets" / "ecosip_dashboard.png", dpi=160)
+df = pd.read_csv(DATA)
+total_reach = int(df.groupby("channel")["reach"].max().sum())
+impressions = int(df["impressions"].sum())
+clicks = int(df["clicks"].sum())
+visits = int(df["website_visits"].sum())
+carts = int(df["add_to_cart"].sum())
+purchases = int(df["purchases"].sum())
+spend = int(df["spend_inr"].sum())
+ctr = clicks / impressions * 100 if impressions else 0
+engagement = df["engagement_rate"].mean()
+
+cols = st.columns(6)
+for col, label, value in zip(
+    cols,
+    ["Reach (sum of channel peaks)", "Impressions", "Avg. engagement", "CTR", "Website visits", "Add-to-carts"],
+    [f"{total_reach:,}", f"{impressions:,}", f"{engagement:.1f}%", f"{ctr:.2f}%", f"{visits:,}", f"{carts:,}"],
+):
+    col.metric(label, value)
+
+left, right = st.columns(2)
+with left:
+    weekly = df.groupby("week", as_index=False)[["impressions", "clicks"]].sum()
+    fig = px.line(weekly, x="week", y=["impressions", "clicks"], markers=True,
+                  title="Weekly campaign activity", labels={"value": "Count", "variable": "Metric"})
+    st.plotly_chart(fig, use_container_width=True)
+with right:
+    channel = df.groupby("channel", as_index=False)[["spend_inr", "clicks", "purchases"]].sum()
+    fig = px.bar(channel, x="channel", y="spend_inr", color="channel", title="Illustrative spend by channel")
+    st.plotly_chart(fig, use_container_width=True)
+
+funnel = pd.DataFrame({"Stage": ["Website visits", "Add-to-carts", "Purchases"],
+                       "Count": [visits, carts, purchases]})
+st.plotly_chart(px.funnel(funnel, x="Count", y="Stage", title="Campaign conversion funnel"),
+                use_container_width=True)
+st.subheader("Channel breakdown")
+st.dataframe(channel, use_container_width=True, hide_index=True)
+st.caption(f"Illustrative spend: ₹{spend:,}  |  Purchases: {purchases:,}. Metrics are synthetic examples for learning.")
