@@ -1,5 +1,9 @@
 # EcoSip — Digital Marketing Campaign
 
+<p align="center">
+  <img src="assets/ecosip_logo.svg" alt="EcoSip — Sip Smart. Live Green." width="420" />
+</p>
+
 **Tagline:** Sip Smart. Live Green.  
 **Project:** Adobe Digital Marketing Skill Development Training  
 **Brand type:** Hypothetical Indian reusable-bottle brand  
