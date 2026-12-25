@@ -1,9 +1,17 @@
-# Instagram Creative
-**Reel idea:** A student moves from class to library to an evening walk, carrying EcoSip.
+# Instagram Campaign Creative — LOOPLOOM
 
-**On-screen hook:** One bottle. Every part of your day.
+**Campaign:** #WearItAgain
 
-**Caption:** Your day goes everywhere. Your bottle should too. 💧 Meet EcoSip — made for classes, commutes and everything in between. Refill your day. Choose reusable.
+**Caption:**
 
-**CTA:** Explore the collection.  
-**Hashtags:** #EcoSip #RefillYourDay #ReusableLiving #EverydayHydration
+Same clothes? New story. ♻️
+
+Give your style a fresh twist with pre-loved finds and reworked pieces from LOOPLOOM. Show us your thrift flip and tag **#WearItAgain**.
+
+**Wear. Repeat. Reduce.**
+
+#LOOPLOOM #CircularFashion #ThriftStyle #UpcycledFashion #WearItAgain
+
+**Suggested Reel:** Start with a simple “before” outfit, cut to a creative thrift flip, then reveal the re-styled look. End with the LOOPLOOM logo and “Explore the Drop”.
+
+**CTA:** Explore the Drop
